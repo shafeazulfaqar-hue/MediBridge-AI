@@ -1,0 +1,23 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# Local databases and user data
+*.db
+*.sqlite
+*.sqlite3
+medibridge_users.json
+medical_history.json
+
+# Test scripts
+check_models.py
+test_gemini.py

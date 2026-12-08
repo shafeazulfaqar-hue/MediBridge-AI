@@ -1,0 +1,10 @@
+streamlit
+google-genai
+python-dotenv
+pypdf
+pandas
+pydantic
+pillow
+pytesseract
+PyMuPDF
+reportlab
